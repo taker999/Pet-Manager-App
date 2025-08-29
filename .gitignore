@@ -1,0 +1,76 @@
+# =========================
+# Global
+# =========================
+*.log
+*.DS_Store
+*.env
+.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+
+# =========================
+# FastAPI / Python backend
+# =========================
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# IDE
+.vscode/
+.idea/
+
+# =========================
+# Flutter / Dart frontend
+# =========================
+# Flutter specific
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+android/.gradle/
+android/app/build/
+
+# Generated plugin registrant
+**/GeneratedPluginRegistrant.java
+**/GeneratedPluginRegistrant.swift
+
+# Android
+*.apk
+*.aar
+*.iml
+.gradle
+/local.properties
+**/out/
+
+# Others
+*.lock
+pubspec.lock
