@@ -1,4 +1,4 @@
-from fastapi import APIRouter, HTTPException, Depends
+from fastapi import APIRouter, HTTPException, Depends, status
 from database import db
 from passlib.context import CryptContext
 from fastapi.security import OAuth2PasswordBearer
@@ -54,7 +54,7 @@ async def get_current_user(token: str = Depends(oauth2_scheme)):
         raise HTTPException(status_code=401, detail="Invalid token")
 
 
-@router.post("/register")
+@router.post("/register", status_code=status.HTTP_201_CREATED)
 async def register(data: RegisterRequest):
     if await get_user(data.email):
         raise HTTPException(status_code=400, detail="Email already registered")
